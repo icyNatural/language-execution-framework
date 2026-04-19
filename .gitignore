@@ -1,0 +1,5 @@
+﻿.vscode/
+dist/
+*.zip
+Thumbs.db
+.DS_Store

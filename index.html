@@ -1,0 +1,218 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>language-execution-framework</title>
+  <style>
+    :root{
+      --bg:#07111d;
+      --panel:#0d1b2a;
+      --line:#1f3b57;
+      --text:#eaf4ff;
+      --muted:#9ab3ca;
+      --cyan:#31c6ff;
+      --green:#41f0b5;
+      --red:#ff6b6b;
+      --glow:0 0 30px rgba(49,198,255,.18);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Segoe UI, Inter, Arial, sans-serif;
+      background:
+        radial-gradient(circle at top, rgba(49,198,255,.10), transparent 35%),
+        linear-gradient(180deg, #050c15 0%, var(--bg) 100%);
+      color:var(--text);
+      min-height:100vh;
+    }
+    .wrap{
+      max-width:1100px;
+      margin:0 auto;
+      padding:48px 20px 80px;
+    }
+    .hero{
+      background:rgba(13,27,42,.75);
+      border:1px solid var(--line);
+      border-radius:24px;
+      padding:32px;
+      box-shadow:var(--glow);
+      backdrop-filter: blur(10px);
+    }
+    h1{
+      font-size:clamp(2rem,5vw,4rem);
+      line-height:1.02;
+      margin:0 0 12px;
+      letter-spacing:.02em;
+    }
+    .accent{color:var(--cyan)}
+    .subtitle{
+      color:var(--muted);
+      font-size:1.1rem;
+      max-width:800px;
+      margin-bottom:24px;
+    }
+    .law{
+      font-size:1.3rem;
+      font-weight:700;
+      color:var(--green);
+      margin-top:18px;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:18px;
+      margin-top:28px;
+    }
+    .card{
+      background:rgba(13,27,42,.8);
+      border:1px solid var(--line);
+      border-radius:20px;
+      padding:20px;
+      box-shadow:var(--glow);
+    }
+    .card h2{
+      margin:0 0 10px;
+      font-size:1.1rem;
+      color:var(--cyan);
+    }
+    .muted{color:var(--muted)}
+    ul{
+      margin:0;
+      padding-left:18px;
+      line-height:1.7;
+    }
+    .example{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:18px;
+      margin-top:28px;
+    }
+    .bad,.good{
+      border-radius:20px;
+      padding:22px;
+      border:1px solid var(--line);
+      background:rgba(13,27,42,.8);
+    }
+    .bad h3{color:var(--red)}
+    .good h3{color:var(--green)}
+    code{
+      display:block;
+      margin-top:10px;
+      padding:14px;
+      border-radius:14px;
+      background:#08121f;
+      border:1px solid var(--line);
+      color:#dff6ff;
+      white-space:pre-wrap;
+      font-family:Consolas, monospace;
+    }
+    .footer{
+      margin-top:30px;
+      color:var(--muted);
+      font-size:.95rem;
+    }
+    @media (max-width:800px){
+      .example{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="muted">language-execution-framework</div>
+      <h1>Words set conditions.<br><span class="accent">Instructions run behavior.</span></h1>
+      <div class="subtitle">
+        A system for translating language into executable instructions that drive consistent behavior instead of drift.
+      </div>
+      <div class="law">If the instruction isn’t clear, the environment will decide the outcome.</div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Model</h2>
+        <div class="muted">How behavior actually forms</div>
+        <ul>
+          <li>Semantic</li>
+          <li>Instruction</li>
+          <li>Behavior</li>
+          <li>Environment</li>
+          <li>Outcome</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Framework</h2>
+        <div class="muted">Language types that control life</div>
+        <ul>
+          <li>Placement</li>
+          <li>Structure</li>
+          <li>Boundary</li>
+          <li>Trigger</li>
+          <li>Measurement</li>
+          <li>Default state</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>System</h2>
+        <div class="muted">Life instruction engine</div>
+        <ul>
+          <li>Detect friction</li>
+          <li>Translate vague -> executable</li>
+          <li>Install rule</li>
+          <li>Align environment</li>
+          <li>Execute + refine</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="example">
+      <div class="bad">
+        <h3>Weak input</h3>
+        <div class="muted">Intent without runnable structure</div>
+        <code>"I need to focus"</code>
+        <ul>
+          <li>No location</li>
+          <li>No time</li>
+          <li>No constraint</li>
+          <li>No trigger</li>
+          <li>Environment fills the gap</li>
+        </ul>
+      </div>
+
+      <div class="good">
+        <h3>Executable input</h3>
+        <div class="muted">Clear instruction the system can run</div>
+        <code>9–10 AM. Desk. No phone.</code>
+        <ul>
+          <li>Location defined</li>
+          <li>Time defined</li>
+          <li>Constraint defined</li>
+          <li>Behavior stabilizes</li>
+          <li>Environment supports the outcome</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>7 Realities</h2>
+        <ul>
+          <li>Meaning ≠ action</li>
+          <li>Intention ≠ execution</li>
+          <li>Emotion ≠ structure</li>
+          <li>Instructions run behavior</li>
+          <li>Vague language creates drift</li>
+          <li>Clear language creates consistency</li>
+          <li>No instruction = environment decides</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="footer">
+      Speedshell build. PowerShell-first. Rebuildable. Portable.
+    </div>
+  </div>
+</body>
+</html>
