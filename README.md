@@ -6,6 +6,8 @@
 
 If the instruction isn’t clear, the environment will decide the outcome.
 
+![Framework](assets/behavior.png)
+
 ## What this is
 
 Most language describes reality.
