@@ -49,6 +49,71 @@ If you don’t define the rule, your surroundings will.
 - "I need to focus" -> no executable instruction
 - "9–10 AM. Desk. No phone." -> executable instruction
 
+## Case Study — Realworld failure → system correction
+
+### Initial state
+
+“I need to get off my phone”  
+“My phone is an obstacle”
+
+- removal-based language  
+- no placement  
+- no structure  
+- no executable instruction  
+
+### What actually happened
+
+No instruction → behavior defaulted
+
+- phone carried during work  
+- exposed to movement and risk  
+
+Environment interaction:
+
+- movement (riding jack)  
+- drop event  
+- forklift  
+
+### Outcome
+
+- phone dropped  
+- phone crushed  
+- forced removal achieved  
+
+### System interpretation
+
+The constraint was defined (“get off phone”)  
+but the instruction was not  
+
+So the environment completed it randomly.
+
+---
+
+### Corrected system
+
+**Language**
+- “Phone lives in bag during work”  
+- “Phone checked during breaks only”  
+
+**Instruction layer**
+- WHERE → bag  
+- WHEN → breaks  
+- LIMIT → not during work  
+- TRIGGER → break = access  
+
+### Result
+
+- behavior stabilized  
+- environment supported the rule  
+- outcome controlled instead of random  
+
+---
+
+### Takeaway
+
+If you define the constraint but not the instruction,  
+the environment will complete it for you.
+
 Same intention. Different outcome.
 
 ## Project structure
