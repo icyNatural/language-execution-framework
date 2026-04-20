@@ -19,7 +19,7 @@ It turns vague statements into runnable instructions.
 ## Core model
 
 Internal language
-→ becomes instructions → drives behavior → interacts with environment → produces outcome
+Internal language → Instructions → Behavior → Environment → Outcome
 
 ## Principles
 
